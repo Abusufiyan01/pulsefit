@@ -1,19 +1,6 @@
-# 🔥 PulseFit — AI-Powered Fitness & Workout Tracker
+# 🔥 PulseFit — API Reference & Extended App Guide
 
-<div align="center">
-
-![PulseFit Banner](https://via.placeholder.com/1200x300/FF5A1F/FFFFFF?text=PulseFit+%E2%80%94+Train+Smarter.+Live+Better.)
-
-**A production-quality, full-stack fitness tracking web application built with React, Node.js, and MongoDB — powered by Google Gemini AI.**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-24.x-green.svg)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-18.x-blue.svg)](https://reactjs.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-7.x-green.svg)](https://mongodb.com/)
-
-[Live Demo](#) · [Report Bug](#) · [Request Feature](#)
-
-</div>
+**A full-stack fitness and workout tracking web application built with React, Node.js/Express, and MongoDB — with optional Google Gemini AI recommendations and a deterministic rule-based fallback.**
 
 ---
 
@@ -457,7 +444,7 @@ Tests cover:
 
 ### 3. Embedded Database Socket Permissions on Windows
 - **Issue:** When running automated test suites or local development on Windows environments without a pre-installed `mongod.exe` service, tests failed with `connect EACCES`.
-- **Solution:** `server/src/config/db.js` includes an automatic fallback to `mongodb-memory-server` saving to `server/data/db`. When running in sandboxed shells, run tests outside the socket isolation sandbox (`BypassSandbox: true` or standard terminal permissions).
+- **Solution:** `server/src/config/db.js` includes an automatic fallback to `mongodb-memory-server` saving to `server/data/db`. Run tests in a normal local terminal with loopback socket permissions enabled.
 
 ---
 
