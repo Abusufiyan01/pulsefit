@@ -160,8 +160,8 @@ PulseFit is engineered for lightweight footprint, cross-platform adaptability, a
 - **Network Interface Card (NIC):** High-speed broadband Ethernet or Wi-Fi (802.11ac/ax) for dependency installation, remote repository synchronization, and external AI API invocation.
 - **Display Output:** 1920 × 1080 resolution monitor for multi-screen responsive viewport simulation.
 
-### 2. Production Server Cloud Hardware (Minimum Virtualized Instance)
-- **Virtual CPU:** 1 vCPU to 2 vCPUs (e.g., AWS EC2 t3.small, DigitalOcean Droplet, or Vercel Serverless runtime).
+### 2. Server Hosting Hardware (Minimum Recommended)
+- **Virtual CPU:** 1 vCPU to 2 vCPUs.
 - **Server RAM:** 1 GB to 2 GB RAM.
 - **Persistent Disk Storage:** 20 GB NVMe SSD storage for operating system, MongoDB documents, and uploaded physique photographs.
 - **Bandwidth:** 1 Gbps port with unmetered or 1 TB/month transfer capacity.
@@ -1275,7 +1275,7 @@ While PulseFit achieves its core architectural and functional objectives, certai
 1. **Manual Logging Requirement:**
    - Users must manually input sets, repetitions, weights, and food portions. The application does not currently integrate computer vision for automated barcode scanning of packaged foods or camera-based exercise form analysis.
 2. **Filesystem Storage Dependency:**
-   - In its current configuration, uploaded progress photos are stored on the local server filesystem under `/uploads`. For planetary enterprise scale across multi-server serverless clusters, assets should be migrated to cloud object stores such as Amazon S3 or Cloudinary.
+   - In its current configuration, uploaded progress photos are stored on the local server filesystem under `/uploads`. Scaling across multiple server instances would require migrating media files to shared or managed object storage.
 3. **Absence of Hardware Wearable Telemetry:**
    - PulseFit does not currently interface directly over Web Bluetooth with commercial fitness smartwatches (e.g., Apple Watch, Garmin, Fitbit) to passively synchronize active heart rate, sleep stages, or step counts.
 4. **Third-Party AI Quota Limits:**
